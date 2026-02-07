@@ -1,0 +1,47 @@
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs and temp
+*.log
+cookies.txt
+.dagster/
+
+# Personal / internal docs (do not publish)
+/journal.md
+/DEMO_SCRIPT.md
+/COMPREHENSIVE_CODEBASE_ANALYSIS.md
+/TECHNICAL_DEEP_DIVE.md
+/Databricks*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
